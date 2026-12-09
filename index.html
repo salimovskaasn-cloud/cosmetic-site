@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahar — Luxury Skincare, Makeup & Perfume in Baku</title>
+<meta name="description" content="Sahar is Baku’s beauty atelier: curated skincare, makeup, perfumes, hair and body care. Shop online with delivery across Azerbaijan.">
+<meta property="og:title" content="Sahar — Luxury Beauty Atelier, Baku">
+<meta property="og:description" content="Skin, at first light. Curated skincare, makeup and perfumes.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1200&q=75">
+<meta name="theme-color" content="#faf6ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Sahar Beauty Atelier","telephone":"+994 12 555 07 31","email":"hello@sahar-beauty.az","address":{"@type":"PostalAddress","streetAddress":"21 Istiglaliyyat Street","addressLocality":"Baku","postalCode":"AZ1001","addressCountry":"AZ"},"openingHours":["Mo-Sa 10:00-21:00","Su 11:00-19:00"]}</script>
+<style>
+:root{--iv:#faf6ef;--bg:#f2e9dc;--pk:#f0d9d4;--pk2:#e6c3bc;--ch:#e4cfa6;--au:#b08d57;--au2:#8f6f3f;--ink:#3a2e2a;--mu:#7b6c64;--wh:#fffdf9;--serif:"Bellefair","Didot",Georgia,serif;--sans:"Figtree","Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.22,.61,.36,1);--sh:0 14px 40px -18px rgba(120,86,60,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 1rem/1.7 var(--sans);color:var(--ink);background:var(--iv);overflow-x:hidden}
+body.lock{overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--au);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}
+h2{font-size:clamp(2rem,4.6vw,3.3rem);margin-bottom:.8rem}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(4rem,9vw,7.5rem) 0}
+.alt{background:var(--bg)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.sec-h p{color:var(--mu);max-width:32rem}
+.ph{background:linear-gradient(135deg,var(--pk),var(--bg)) center/cover;overflow:hidden}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.8rem 2rem;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--iv);font-weight:500;transition:background .5s var(--ease),color .5s var(--ease),border-color .5s var(--ease),transform .5s var(--ease)}
+.btn:hover{background:var(--au);border-color:var(--au);color:var(--wh);transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--ink)}
+.btn.o:hover{background:var(--pk2);border-color:var(--pk2);color:var(--ink)}
+.btn.sm{min-height:42px;padding:.5rem 1.2rem;font-size:.92rem;width:100%}
+.btn.g{background:var(--au);border-color:var(--au);color:var(--wh)}
+.btn.g:hover{background:var(--ink);border-color:var(--ink)}
+
+/* loader */
+#ld{position:fixed;inset:0;z-index:200;background:var(--iv);display:grid;place-items:center;transition:opacity .9s var(--ease) .1s,visibility 0s 1s}
+#ld span{font:clamp(2.6rem,9vw,5rem) var(--serif);letter-spacing:.28em;color:var(--au);animation:br 1.3s ease-in-out infinite alternate}
+.ready #ld{opacity:0;visibility:hidden}
+@keyframes br{from{opacity:.3}to{opacity:1}}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:60;padding:1rem 0;transition:background .5s,box-shadow .5s,padding .5s}
+header.solid{background:rgba(250,246,239,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(176,141,87,.25);padding:.55rem 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{font:1.9rem/1 var(--serif);letter-spacing:.22em;position:relative;z-index:70}
+nav>ul{display:flex;gap:2rem;list-style:none;align-items:center}
+nav a,nav .dt{position:relative;font-size:.97rem;background:none;border:0;padding:.3rem 0}
+nav>ul>li>a::after,.dt::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--au);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+nav>ul>li>a:hover::after,.dd:hover .dt::after{transform:scaleX(1)}
+.dd{position:relative}
+.dd ul{position:absolute;top:100%;left:-1rem;min-width:220px;list-style:none;padding:.6rem;background:var(--wh);border-radius:16px;box-shadow:var(--sh);border:1px solid rgba(176,141,87,.2);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .4s var(--ease),transform .4s var(--ease),visibility .4s}
+.dd:hover ul,.dd:focus-within ul{opacity:1;visibility:visible;transform:none}
+.dd ul a{display:block;padding:.55rem .9rem;border-radius:10px;transition:background .4s}
+.dd ul a:hover{background:var(--pk)}
+.tools{display:flex;gap:.4rem;position:relative;z-index:70}
+.ib{position:relative;width:46px;height:46px;border-radius:50%;border:0;background:transparent;display:grid;place-items:center;transition:background .4s var(--ease)}
+.ib:hover{background:var(--pk)}
+.ib svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.bd{position:absolute;top:3px;right:2px;min-width:19px;height:19px;padding:0 5px;border-radius:99px;background:var(--au);color:var(--wh);font-size:.7rem;line-height:19px;text-align:center;font-weight:600;transition:transform .4s var(--ease)}
+.bd.pop{transform:scale(1.4)}
+.bd:empty,.bd[data-n="0"]{display:none}
+.burger{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:7rem 0 4rem}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{transform:scale(1.1);transition:transform 9s var(--ease)}
+.ready .hero .bg img{transform:none}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(250,246,239,.95) 8%,rgba(250,246,239,.7) 45%,rgba(250,246,239,0) 80%)}
+.hero h1{font-size:clamp(3.4rem,10vw,8rem);letter-spacing:.14em;font-weight:400}
+.hero .sl{font:italic clamp(1.4rem,3vw,2.2rem) var(--serif);color:var(--au2);margin:.6rem 0 1.2rem}
+.hero p.d{max-width:26rem;color:var(--mu);margin-bottom:2rem}
+.hero .ac{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero .wrap>*{opacity:0;transform:translateY(26px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.ready .hero .wrap>*{opacity:1;transform:none}
+.ready .hero .wrap>:nth-child(1){transition-delay:.7s}.ready .hero .wrap>:nth-child(2){transition-delay:1s}.ready .hero .wrap>:nth-child(3){transition-delay:1.25s}.ready .hero .wrap>:nth-child(4){transition-delay:1.5s}
+
+/* categories (arches) */
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2rem}
+.cat{display:block;text-align:center;background:none;border:0;transition:transform .6s var(--ease)}
+.cat .ph{display:block;aspect-ratio:3/4;border-radius:999px 999px 16px 16px;margin-bottom:.9rem}
+.cat img,.pc .ph img,.ab .ph img,.offer img{transition:transform 1.2s var(--ease)}
+.cat:hover{transform:translateY(-6px)}
+.cat:hover img,.pc:hover .ph img{transform:scale(1.07)}
+.cat>span:last-child{font:1.35rem var(--serif);transition:color .4s}
+.cat:hover>span:last-child{color:var(--au2)}
+
+/* products */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.chip{padding:.5rem 1.2rem;border-radius:99px;border:1px solid rgba(176,141,87,.5);background:transparent;transition:background .4s var(--ease),color .4s var(--ease),border-color .4s}
+.chip:hover{background:var(--pk)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--iv)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;transition:opacity .35s}
+.grid.f{opacity:0}
+.pc{display:flex;flex-direction:column;background:var(--wh);border:1px solid rgba(176,141,87,.2);border-radius:20px;overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.pc:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.pc .ph{position:relative;aspect-ratio:1}
+.tag{position:absolute;top:.8rem;left:.8rem;padding:.2rem .8rem;border-radius:99px;background:var(--ch);font-size:.78rem;font-weight:600;color:var(--ink);z-index:2}
+.tag.n{background:var(--pk2)}
+.wl{position:absolute;top:.6rem;right:.6rem;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,253,249,.9);display:grid;place-items:center;transition:background .4s,transform .4s var(--ease)}
+.wl:hover{background:var(--pk);transform:scale(1.08)}
+.wl svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.6;transition:fill .4s,stroke .4s}
+.wl.on svg{fill:#c9788a;stroke:#c9788a}
+.pb{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.25rem;flex:1}
+.br{font-size:.85rem;color:var(--au2);font-weight:500}
+.pb h3{font-size:1.35rem}
+.pb p{font-size:.92rem;color:var(--mu);line-height:1.5;flex:1}
+.pr{display:flex;gap:.6rem;align-items:baseline;margin:.6rem 0 .8rem;font-weight:600}
+.pr s{font-weight:400;color:var(--mu);font-size:.9rem}
+.pr b{font-size:1.15rem}
+
+/* offers */
+.offers{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem}
+.offer{position:relative;min-height:380px;border-radius:28px;overflow:hidden;display:flex;align-items:flex-end;padding:2.2rem;isolation:isolate}
+.offer>img{position:absolute;inset:0;z-index:-2}
+.offer::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(58,46,42,.75),rgba(58,46,42,.05) 70%)}
+.offer:hover>img{transform:scale(1.06)}
+.offer{color:var(--iv)}
+.offer h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:.4rem}
+.offer p{max-width:22rem;margin-bottom:1.2rem;opacity:.92}
+.offer .btn{background:var(--iv);border-color:var(--iv);color:var(--ink)}
+.offer .btn:hover{background:var(--ch);border-color:var(--ch)}
+
+/* about */
+.ab{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.ab .ph{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;max-width:460px}
+.ab p{color:var(--mu);margin-bottom:1rem;max-width:34rem}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem}
+.vals div{padding-top:1rem;border-top:1px solid var(--au)}
+.vals h3{font-size:1.3rem;margin-bottom:.2rem}
+.vals p{font-size:.9rem;margin:0}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.rc{background:var(--wh);border-radius:20px;padding:1.6rem;border:1px solid rgba(176,141,87,.2);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.rc:hover{transform:translateY(-5px);box-shadow:var(--sh)}
+.st{color:var(--au);letter-spacing:.15em;margin-bottom:.6rem}
+.rc p{font:1.15rem/1.45 var(--serif);margin-bottom:1rem}
+.rc small{color:var(--mu)}
+
+/* contact */
+.ct{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(2rem,5vw,5rem)}
+.ct dl{display:grid;gap:1.2rem;margin:1.8rem 0}
+.ct dt{font:1.2rem var(--serif);color:var(--au2)}
+.ct a:hover{color:var(--au2)}
+.map{border-radius:28px;overflow:hidden;min-height:400px;border:1px solid rgba(176,141,87,.3)}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;filter:sepia(.35) saturate(.8);transition:filter .8s}
+.map:hover iframe{filter:none}
+.soc{display:flex;gap:.6rem}
+.soc a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(176,141,87,.6);display:grid;place-items:center;transition:background .5s var(--ease),color .5s var(--ease),transform .5s var(--ease)}
+.soc a:hover{background:var(--au);color:var(--wh);transform:translateY(-3px)}
+.soc svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* footer */
+footer{background:var(--ink);color:var(--bg);padding:4.5rem 0 2rem}
+.ft{display:grid;grid-template-columns:1.3fr .8fr .9fr 1.4fr;gap:2.5rem}
+footer .logo{color:var(--ch);display:inline-block;margin-bottom:.8rem}
+footer h4{font:1.25rem var(--serif);color:var(--ch);margin-bottom:.8rem;font-weight:400}
+footer ul{list-style:none;display:grid;gap:.4rem;font-size:.95rem}
+footer a{opacity:.8;transition:opacity .4s,color .4s}
+footer a:hover{opacity:1;color:var(--ch)}
+footer .soc a{border-color:rgba(228,207,166,.5)}
+footer .soc a:hover{color:var(--ink);background:var(--ch)}
+.nl{display:flex;background:rgba(255,255,255,.08);border-radius:99px;padding:5px;margin-top:.6rem}
+.nl input{flex:1;min-width:0;background:none;border:0;padding:.5rem 1rem;color:var(--iv)}
+.nl input::placeholder{color:rgba(242,233,220,.55)}
+.nl input:focus{outline:0}
+.nl .btn{min-height:42px;padding:.4rem 1.3rem;background:var(--ch);border-color:var(--ch);color:var(--ink)}
+.nl .btn:hover{background:var(--pk2);border-color:var(--pk2)}
+#nm{min-height:1.5em;font-size:.9rem;margin-top:.5rem;color:var(--ch)}
+.cp{margin-top:3rem;padding-top:1.4rem;border-top:1px solid rgba(228,207,166,.2);font-size:.85rem;opacity:.65}
+
+/* cart drawer */
+#ov{position:fixed;inset:0;z-index:80;background:rgba(58,46,42,.45);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+#ov.on{opacity:1;visibility:visible}
+#cart{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(430px,100%);background:var(--iv);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .6s var(--ease);box-shadow:-20px 0 60px -30px rgba(0,0,0,.4)}
+#cart.on{transform:none}
+#cart>header{position:static;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 1.5rem;border-bottom:1px solid rgba(176,141,87,.3);background:none;backdrop-filter:none;box-shadow:none}
+#cart h2{font-size:1.8rem;margin:0}
+.ship{padding:1rem 1.5rem 0;font-size:.88rem;color:var(--mu)}
+.bar{height:5px;border-radius:9px;background:var(--bg);margin-top:.4rem;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--au);transition:width .7s var(--ease)}
+#items{flex:1;overflow:auto;padding:1rem 1.5rem}
+.it{display:grid;grid-template-columns:76px 1fr auto;gap:1rem;padding:1rem 0;border-bottom:1px solid rgba(176,141,87,.2);animation:in .5s var(--ease)}
+@keyframes in{from{opacity:0;transform:translateX(20px)}}
+.it .ph{width:76px;height:76px;border-radius:14px}
+.it h3{font-size:1.1rem;line-height:1.2}
+.it small{color:var(--mu)}
+.q{display:inline-flex;align-items:center;margin-top:.4rem;border:1px solid rgba(176,141,87,.5);border-radius:99px}
+.q button{width:34px;height:34px;border:0;background:none;border-radius:50%;font-size:1.1rem;transition:background .4s}
+.q button:hover{background:var(--pk)}
+.q span{min-width:24px;text-align:center;font-weight:500}
+.rm{background:none;border:0;color:var(--mu);font-size:.82rem;text-decoration:underline;align-self:start}
+.rm:hover{color:var(--au2)}
+.em{text-align:center;color:var(--mu);padding:3rem 0}
+.ctot{padding:1.2rem 1.5rem 1.5rem;border-top:1px solid rgba(176,141,87,.3);background:var(--wh)}
+.ctot div{display:flex;justify-content:space-between;font-size:1.2rem;font-weight:600;margin-bottom:1rem}
+.ctot .btn{width:100%}
+#toast{position:fixed;left:50%;bottom:1.5rem;z-index:120;transform:translate(-50%,30px);background:var(--ink);color:var(--iv);padding:.8rem 1.5rem;border-radius:99px;opacity:0;visibility:hidden;transition:all .5s var(--ease);max-width:calc(100% - 2rem);text-align:center}
+#toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.l{transform:translateX(-36px)}.rv.r{transform:translateX(36px)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1050px){.cats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.rev{grid-template-columns:repeat(2,1fr)}.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+.burger{display:grid}
+nav{position:fixed;inset:0;z-index:65;background:var(--iv);padding:6rem 2rem 2rem;overflow:auto;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+nav.on{opacity:1;visibility:visible}
+nav>ul{flex-direction:column;align-items:flex-start;gap:1.1rem;font:1.9rem var(--serif)}
+nav a,nav .dt{font-size:inherit}
+.dd ul{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;background:none;padding:.2rem 0 0 .8rem;font:1.2rem var(--sans)}
+.hero::after{background:linear-gradient(0deg,rgba(250,246,239,.95) 25%,rgba(250,246,239,.55) 70%,rgba(250,246,239,.2))}
+.hero{align-items:flex-end}
+.grid{grid-template-columns:repeat(2,1fr)}
+.offers,.ab,.ct{grid-template-columns:1fr}
+.ab .ph{margin-inline:auto}
+}
+@media(max-width:560px){.cats{grid-template-columns:repeat(2,1fr)}.grid{gap:.8rem}.pb{padding:.9rem}.pb p{display:none}.pb h3{font-size:1.15rem}.rev,.vals,.ft{grid-template-columns:1fr}.offer{min-height:320px;padding:1.5rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="ld" aria-hidden="true"><span>SAHAR</span></div>
+
+<header id="hd">
+  <div class="wrap">
+    <a href="#home" class="logo" aria-label="Sahar — home">SAHAR</a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li class="dd"><button class="dt" aria-haspopup="true">Shop</button><ul id="ddl"></ul></li>
+        <li><a href="#best">Best sellers</a></li>
+        <li><a href="#new">New</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#about">Our story</a></li>
+        <li><a href="#contact">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button class="ib" id="wlb" aria-label="Wishlist" title="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="bd" id="wc" data-n="0"></span></button>
+      <button class="ib" id="cb" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bd" id="cc" data-n="0"></span></button>
+      <button class="ib burger" id="bg" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" id="bgs"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="bg ph"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1920&q=75" alt="Model with luminous skin and soft pink makeup" fetchpriority="high"></div>
+  <div class="wrap">
+    <h1>Sahar</h1>
+    <div class="sl">Skin, at first light.</div>
+    <p class="d">A Baku atelier of curated skincare, colour and fragrance, chosen for results you can see and rituals you will keep.</p>
+    <div class="ac"><a href="#featured" class="btn" data-cat="">Shop Now</a><a href="#cats" class="btn o">Explore Products</a></div>
+  </div>
+</section>
+
+<section id="cats">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>Shop by category</h2><p>Six collections, each edited by our beauty advisors.</p></div>
+    <div class="cats rv" id="catg"></div>
+  </div>
+</section>
+
+<section class="alt" id="featured">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>Featured products</h2><p>The pieces our advisors reach for first.</p></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="g-f"></div>
+  </div>
+</section>
+
+<section id="best">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>Best sellers</h2><p>Most loved by Sahar customers this season.</p></div>
+    <div class="grid rv" id="g-b"></div>
+  </div>
+</section>
+
+<section class="alt" id="new">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>New arrivals</h2><p>Just landed in the atelier.</p></div>
+    <div class="grid rv" id="g-n"></div>
+  </div>
+</section>
+
+<section id="offers">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>Special offers</h2><p>Seasonal edits at kinder prices, while stocks last.</p></div>
+    <div class="offers rv">
+      <article class="offer"><img class="ph" loading="lazy" src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1400&q=75" alt="Skincare bottles on a marble surface"><div><h3>Winter glow: up to 25% off skincare</h3><p>Serums, creams and masks to carry your skin through the cold months.</p><button class="btn" data-cat="Skincare">Shop skincare</button></div></article>
+      <article class="offer"><img class="ph" loading="lazy" src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=75" alt="Luxury perfume bottle"><div><h3>The gifting edit</h3><p>Signature perfumes, ready to give. Free gift wrap on every order.</p><button class="btn" data-cat="Perfumes">Shop perfumes</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="about">
+  <div class="wrap ab">
+    <div class="ph rv l"><img loading="lazy" src="https://images.unsplash.com/photo-1515688594390-b649af70d282?auto=format&fit=crop&w=900&q=75" alt="Woman applying skincare in soft light"></div>
+    <div class="rv r">
+      <h2>Beauty with<br>a quiet confidence</h2>
+      <p>Sahar means dawn. We opened in 2018 on Istiglaliyyat Street with one idea: that a few excellent products, chosen with care, beat a bathroom shelf of compromises.</p>
+      <p>Every brand we stock is tested by our team for a full month before it reaches you. We favour considered formulas, recyclable glass and honest results.</p>
+      <div class="vals">
+        <div><h3>Curated</h3><p>Fewer, better products from independent houses.</p></div>
+        <div><h3>Tested</h3><p>Thirty days of real use by our own advisors.</p></div>
+        <div><h3>Kind</h3><p>Cruelty-free, with recyclable packaging.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>Kind words</h2><p>From the people who shop with us.</p></div>
+    <div class="rev rv" id="rev"></div>
+  </div>
+</section>
+
+<section class="alt" id="contact">
+  <div class="wrap ct">
+    <div class="rv l">
+      <h2>Visit the atelier</h2>
+      <dl>
+        <div><dt>Address</dt><dd>21 Istiglaliyyat Street<br>Baku AZ1001, Azerbaijan</dd></div>
+        <div><dt>Talk to us</dt><dd><a href="tel:+994125550731">+994 12 555 07 31</a><br><a href="mailto:hello@sahar-beauty.az">hello@sahar-beauty.az</a></dd></div>
+        <div><dt>Opening hours</dt><dd>Monday to Saturday, 10:00 to 21:00<br>Sunday, 11:00 to 19:00</dd></div>
+      </dl>
+      <div class="soc" data-soc></div>
+    </div>
+    <div class="map rv r"><iframe title="Map showing the Sahar store on Istiglaliyyat Street, Baku" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Istiglaliyyat+Street+Baku&z=15&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a href="#home" class="logo">SAHAR</a><p style="opacity:.75;max-width:19rem;margin-bottom:1.2rem">Luxury skincare, colour and fragrance, curated in Baku.</p><div class="soc" data-soc></div></div>
+      <div><h4>Explore</h4><ul><li><a href="#cats">Categories</a></li><li><a href="#best">Best sellers</a></li><li><a href="#new">New arrivals</a></li><li><a href="#offers">Offers</a></li><li><a href="#about">Our story</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>21 Istiglaliyyat St, Baku</li><li><a href="tel:+994125550731">+994 12 555 07 31</a></li><li><a href="mailto:hello@sahar-beauty.az">hello@sahar-beauty.az</a></li></ul></div>
+      <div><h4>The Sahar letter</h4><p style="opacity:.75;font-size:.95rem">New arrivals and private offers, once a month.</p>
+        <form class="nl" id="nf" novalidate><input type="email" id="ne" placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Join</button></form><div id="nm" role="status"></div></div>
+    </div>
+    <p class="cp">© <span id="yr">2026</span> Sahar Beauty Atelier, Baku. All prices in AZN.</p>
+  </div>
+</footer>
+
+<div id="ov"></div>
+<aside id="cart" aria-label="Shopping cart" aria-hidden="true">
+  <header><h2>Your bag</h2><button class="ib" id="cx" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <div class="ship"><span id="shm"></span><div class="bar"><i id="shb"></i></div></div>
+  <div id="items"></div>
+  <div class="ctot"><div><span>Total</span><span id="tot">0.00 AZN</span></div><button class="btn g" id="co">Checkout</button></div>
+</aside>
+<div id="toast" role="status"></div>
+
+<script>
+(function(){
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const PHOTOS=true; /* false = show only the drawn product illustrations */
+const U=(i,w)=>/[\/.]/.test(i)?i:`https://images.unsplash.com/photo-${i}?auto=format&fit=crop&w=${w}&q=75`; /* an id, or your own path/URL such as img/serum.jpg */
+const FREE=120;
+const CATS=[["Skincare","1620916566398-39f1143ab7be"],["Makeup","1522335789203-aabd1fc54bc9"],["Perfumes","1592945403244-b3fbafd7f539"],["Hair Care","1527799820374-dcf8d9d4a388"],["Body Care","1600428877878-1a0fd85beda8"],["Beauty Accessories","1616394584738-fc6e612e71b9"]];
+/* id, category, brand, name, description, price, old price, photo, flags (f featured, b best seller, n new) */
+const P=[
+[1,"Skincare","Lumé","Dew Veil Hyaluronic Serum","Triple-weight hyaluronic acid, 30 ml.",68,85,"1620916566398-39f1143ab7be","fb"],
+[2,"Skincare","Lumé","Silk Barrier Day Cream","Light daily cream with SPF 30, 50 ml.",52,0,"1571781926291-c477ebfd024b","f"],
+[3,"Skincare","Oriel","Rose Clay Renewal Mask","Pink clay and rosehip to polish and soften.",44,0,"1598440947619-2c35fc9aa908","n"],
+[4,"Skincare","Oriel","Night Bloom Retinal Oil","Gentle retinal in a squalane base, 30 ml.",79,0,"1612817288484-6f916006741a","bn"],
+[5,"Makeup","Atelier Nacre","Velvet Satin Lipstick, Rosewood","A creamy, long-wear satin finish.",38,0,"1586495777744-4413f21062fa","fb"],
+[6,"Makeup","Atelier Nacre","Champagne Glow Highlighter","Pearl-fine powder for a lit-from-within sheen.",46,58,"1522335789203-aabd1fc54bc9","f"],
+[7,"Makeup","Atelier Nacre","Skin Veil Foundation","Weightless, buildable coverage in 24 shades.",62,0,"1596462502278-27bfdc403348","n"],
+[8,"Makeup","Atelier Nacre","Petal Blush Duo","Two silky shades for a natural flush.",34,0,"1512496015851-a90fb38ba796","b"],
+[9,"Perfumes","Maison Verre","Éclat d’Ambre, Eau de Parfum","Amber, saffron and warm vanilla, 50 ml.",189,0,"1541643600914-78b084683601","fb"],
+[10,"Perfumes","Maison Verre","Rose Absolue, Eau de Parfum","Damask rose and white musk, 50 ml.",214,245,"1592945403244-b3fbafd7f539","f"],
+[11,"Perfumes","Maison Verre","Néroli Blanc, Eau de Parfum","Orange blossom and cedar, 30 ml.",148,0,"1594035910387-fea47794261f","n"],
+[12,"Hair Care","Verdure","Argan Repair Hair Oil","Weightless shine and frizz control, 50 ml.",42,0,"1527799820374-dcf8d9d4a388","fb"],
+[13,"Hair Care","Verdure","Silk Protein Mask","Deep conditioning for dry, colour-treated hair.",48,0,"1535585209827-a15fcdbc4c2d","n"],
+[14,"Body Care","Verdure","Saffron Body Butter","Whipped shea with a warm saffron scent.",39,0,"1600428877878-1a0fd85beda8","fb"],
+[15,"Body Care","Verdure","Pomegranate Body Scrub","Fine sugar and pomegranate seed oil.",36,0,"1570194065650-d99fb4b8ccb0","n"],
+[16,"Beauty Accessories","Oriel","Rose Quartz Gua Sha","Hand-carved stone for facial massage.",32,0,"1616394584738-fc6e612e71b9","fb"],
+[17,"Beauty Accessories","Atelier Nacre","Kabuki Brush Set, 4 pieces","Soft vegan bristles with a travel pouch.",57,69,"1599305090598-fe179d501227","f"],
+[18,"Hair Care","Verdure","Scalp Ritual Serum","Peptide scalp tonic for fuller-looking hair.",55,0,"1608248597279-f99d160bfcbc","b"]
+];
+const REV=[["Leyla M.",5,"The serum is the first thing that has made my skin look rested. Delivery was next day."],["Aysel H.",5,"Staff in the store matched my foundation perfectly. I felt looked after, not sold to."],["Nigar A.",4,"Rose Absolue is gorgeous and lasts all evening. The gift wrapping was beautiful."],["Sabina R.",5,"Finally a shop with taste. Everything I have bought has been worth it."]];
+const SOC=[["Instagram","<rect x='3' y='3' width='18' height='18' rx='5'/><circle cx='12' cy='12' r='4'/><circle cx='17.4' cy='6.6' r='.6'/>"],["Facebook","<path d='M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z'/>"],["Telegram","<path d='M21 4 3 11l5 2 2 7 3-4 5 4z'/><path d='m8 13 13-9'/>"]];
+
+
+/* Drawn product illustrations: always visible, photo (if it loads) covers them */
+const G="#b08d57",W="#fffdf9",K="#3a2e2a";
+const KIND={1:"serum",2:"jar",3:"tube",4:"serum",5:"lip",6:"compact",7:"pump",8:"compact",9:"perf",10:"perf",11:"perf",12:"serum",13:"jar",14:"jar",15:"tube",16:"gua",17:"brush",18:"pump"};
+const CATK={"Skincare":"serum","Makeup":"lip","Perfumes":"perf","Hair Care":"pump","Body Care":"jar","Beauty Accessories":"brush"};
+const TINT=["#e4cfa6","#e6c3bc","#d9a0a8","#c9a25f","#b0566a"],BG=[["#f0d9d4","#faf6ef"],["#e4cfa6","#faf6ef"],["#f2e9dc","#e6c3bc"]];
+const ART={
+serum:c=>`<rect x="160" y="185" width="80" height="135" rx="16" fill="${W}" stroke="${G}" stroke-width="2"/><rect x="168" y="236" width="64" height="76" rx="9" fill="${c}" opacity=".8"/><rect x="175" y="165" width="50" height="24" rx="5" fill="${G}"/><path d="M188 165v-30a12 12 0 0 1 24 0v30z" fill="${K}"/><rect x="178" y="205" width="44" height="22" rx="3" fill="${W}" opacity=".85"/>`,
+jar:c=>`<rect x="120" y="238" width="160" height="82" rx="18" fill="${W}" stroke="${G}" stroke-width="2"/><rect x="128" y="262" width="144" height="50" rx="10" fill="${c}" opacity=".7"/><rect x="114" y="200" width="172" height="44" rx="12" fill="${G}"/><rect x="130" y="212" width="140" height="3" fill="${W}" opacity=".5"/>`,
+tube:c=>`<path d="M168 284 L232 284 L246 118 L154 118Z" fill="${c}" stroke="${G}" stroke-width="2"/><rect x="164" y="282" width="72" height="40" rx="7" fill="${G}"/><rect x="156" y="104" width="88" height="16" rx="3" fill="${G}" opacity=".7"/><rect x="176" y="190" width="48" height="44" rx="4" fill="${W}" opacity=".7"/>`,
+lip:c=>`<rect x="168" y="232" width="64" height="88" rx="9" fill="${G}"/><rect x="176" y="190" width="48" height="46" rx="4" fill="${K}"/><path d="M180 192V142L200 112l20 30v50z" fill="${c}"/><rect x="168" y="262" width="64" height="3" fill="${W}" opacity=".5"/>`,
+compact:c=>`<rect x="116" y="176" width="168" height="144" rx="26" fill="${G}"/><rect x="134" y="196" width="132" height="104" rx="16" fill="${c}"/><path d="M148 214c30-10 70-10 104 0" stroke="${W}" stroke-width="3" fill="none" opacity=".5"/><rect x="124" y="124" width="152" height="50" rx="20" fill="${W}" stroke="${G}" stroke-width="2"/>`,
+pump:c=>`<rect x="162" y="170" width="76" height="150" rx="14" fill="${W}" stroke="${G}" stroke-width="2"/><rect x="170" y="226" width="60" height="86" rx="8" fill="${c}" opacity=".8"/><rect x="190" y="148" width="20" height="24" fill="${G}"/><rect x="172" y="128" width="46" height="22" rx="7" fill="${K}"/><rect x="214" y="132" width="26" height="8" rx="4" fill="${K}"/>`,
+perf:c=>`<rect x="136" y="188" width="128" height="132" rx="18" fill="${c}" opacity=".55" stroke="${G}" stroke-width="2"/><rect x="148" y="200" width="104" height="108" rx="10" fill="none" stroke="${G}" opacity=".6"/><rect x="184" y="166" width="32" height="24" fill="${G}"/><rect x="170" y="108" width="60" height="60" rx="9" fill="${K}"/><rect x="172" y="236" width="56" height="30" rx="3" fill="${W}" opacity=".85"/>`,
+gua:c=>`<path d="M200 322C108 272 98 202 150 186c30-8 46 14 50 26 4-12 20-34 50-26 52 16 42 86-50 136z" fill="${c}" stroke="${G}" stroke-width="2.5"/><path d="M160 204c14-10 30-4 40 10" stroke="${W}" stroke-width="3" fill="none" opacity=".6"/>`,
+brush:c=>[[-16,-30],[0,0],[16,30]].map(([r,d])=>`<g transform="translate(${d} 0) rotate(${r} 200 322)"><rect x="193" y="210" width="14" height="112" rx="7" fill="${K}"/><rect x="190" y="168" width="20" height="46" fill="${G}"/><path d="M190 170q10-62 20 0z" fill="${c}"/></g>`).join("")
+};
+const art=(k,s)=>{const t=TINT[s%TINT.length],[a,b]=BG[s%3];const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="400" fill="url(#g)"/><circle cx="200" cy="205" r="130" fill="${W}" opacity=".4"/><ellipse cx="200" cy="326" rx="92" ry="9" fill="#7a5a3a" opacity=".18"/>${ART[k](t)}</svg>`;return `url('data:image/svg+xml,${encodeURIComponent(svg)}')`};
+
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let cart=store.get("sahar-cart",{}),wish=store.get("sahar-wish",{}),cat="";
+const money=n=>n.toFixed(2)+" AZN";
+const find=id=>P.find(p=>p[0]==id);
+
+/* Product cards */
+const card=p=>{const[id,c,b,n,d,pr,old,img,fl]=p;const off=old?Math.round((1-pr/old)*100):0;
+return `<article class="pc"><div class="ph" style="background-image:${art(KIND[id],id)}">${off?`<span class="tag">-${off}%</span>`:fl.includes("n")?`<span class="tag n">New</span>`:""}<button class="wl${wish[id]?" on":""}" data-w="${id}" aria-label="Add ${n} to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>${PHOTOS?`<img loading="lazy" src="${U(img,600)}" alt="${n} by ${b}">`:""}</div><div class="pb"><span class="br">${b}</span><h3>${n}</h3><p>${d}</p><div class="pr"><b>${money(pr)}</b>${old?`<s>${money(old)}</s>`:""}</div><button class="btn sm" data-a="${id}">Add to cart</button></div></article>`};
+const fill=(sel,list)=>{$(sel).innerHTML=list.map(card).join("")};
+function featured(){const g=$("#g-f");g.classList.add("f");setTimeout(()=>{fill("#g-f",P.filter(p=>cat?p[1]===cat:p[8].includes("f")));g.classList.remove("f")},300);$$(".chip").forEach(c=>c.classList.toggle("on",c.dataset.cat===cat))}
+fill("#g-b",P.filter(p=>p[8].includes("b")).slice(0,4));
+fill("#g-n",P.filter(p=>p[8].includes("n")).slice(0,4));
+fill("#g-f",P.filter(p=>p[8].includes("f")));
+
+$("#chips").innerHTML=[["All",""],...CATS.map(c=>[c[0],c[0]])].map(([l,v],i)=>`<button class="chip${i?"":" on"}" data-cat="${v}">${l}</button>`).join("");
+$("#catg").innerHTML=CATS.map(([n,i],x)=>`<button class="cat" data-cat="${n}"><span class="ph" style="background-image:${art(CATK[n],x+1)}">${PHOTOS?`<img loading="lazy" src="${U(i,500)}" alt="${n}">`:""}</span><span>${n}</span></button>`).join("");
+$("#ddl").innerHTML=CATS.map(([n])=>`<li><a href="#featured" data-cat="${n}">${n}</a></li>`).join("");
+$("#rev").innerHTML=REV.map(([n,s,t])=>`<figure class="rc"><div class="st" aria-label="${s} out of 5">${"★".repeat(s)}${"☆".repeat(5-s)}</div><p>“${t}”</p><small>${n}, verified buyer</small></figure>`).join("");
+$$("[data-soc]").forEach(s=>s.innerHTML=SOC.map(([n,p])=>`<a href="#" aria-label="${n}" onclick="return false"><svg viewBox="0 0 24 24">${p}</svg></a>`).join(""));
+
+/* Cart */
+const toast=(m)=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2200)};
+const badge=(el,n)=>{el.textContent=n||"";el.dataset.n=n;el.classList.add("pop");setTimeout(()=>el.classList.remove("pop"),300)};
+function drawCart(){
+ const ids=Object.keys(cart);let tot=0,cnt=0;
+ $("#items").innerHTML=ids.length?ids.map(id=>{const p=find(id),q=cart[id];tot+=p[5]*q;cnt+=q;return `<div class="it"><div class="ph" style="background-image:${art(KIND[id],+id)}">${PHOTOS?`<img src="${U(p[7],200)}" alt="${p[3]}">`:""}</div><div><h3>${p[3]}</h3><small>${p[2]}, ${money(p[5])}</small><br><div class="q"><button data-q="${id}" data-d="-1" aria-label="Decrease quantity">−</button><span>${q}</span><button data-q="${id}" data-d="1" aria-label="Increase quantity">+</button></div></div><button class="rm" data-r="${id}">Remove</button></div>`}).join(""):`<p class="em">Your bag is empty.<br>Discover something lovely.</p>`;
+ $("#tot").textContent=money(tot);badge($("#cc"),cnt);
+ $("#shb").style.width=Math.min(100,tot/FREE*100)+"%";
+ $("#shm").textContent=!cnt?`Free delivery on orders over ${FREE} AZN`:tot>=FREE?"You have unlocked free delivery":`Add ${money(FREE-tot)} more for free delivery`;
+ store.set("sahar-cart",cart);
+}
+const openCart=o=>{$("#cart").classList.toggle("on",o);$("#ov").classList.toggle("on",o);$("#cart").setAttribute("aria-hidden",!o);document.body.classList.toggle("lock",o)};
+function closeNav(){$("#nav").classList.remove("on");$("#bg").setAttribute("aria-expanded","false");$("#bgs").innerHTML="<path d='M4 8h16M4 16h16'/>";document.body.classList.remove("lock")}
+
+/* Delegated clicks */
+document.addEventListener("click",e=>{
+ const t=e.target.closest("[data-a],[data-w],[data-q],[data-r],[data-cat]");
+ if(t){
+  if(t.dataset.a){const id=t.dataset.a;cart[id]=(cart[id]||0)+1;drawCart();toast(`${find(id)[3]} added to your bag`)}
+  else if(t.dataset.w){const id=t.dataset.w;wish[id]?delete wish[id]:wish[id]=1;$$(`[data-w="${id}"]`).forEach(b=>b.classList.toggle("on",!!wish[id]));badge($("#wc"),Object.keys(wish).length);store.set("sahar-wish",wish);toast(wish[id]?"Saved to your wishlist":"Removed from wishlist")}
+  else if(t.dataset.q){const id=t.dataset.q;cart[id]+=+t.dataset.d;if(cart[id]<1)delete cart[id];drawCart()}
+  else if(t.dataset.r){delete cart[t.dataset.r];drawCart()}
+  else if(t.dataset.cat!==undefined){cat=t.dataset.cat;featured();closeNav();if(!t.matches("a"))$("#featured").scrollIntoView({behavior:"smooth"})}
+ }
+});
+$("#cb").onclick=()=>openCart(true);$("#cx").onclick=$("#ov").onclick=()=>openCart(false);
+$("#wlb").onclick=()=>{const n=Object.keys(wish).length;toast(n?`${n} item${n>1?"s":""} in your wishlist`:"Tap the heart on any product to save it")};
+$("#co").onclick=()=>{if(!Object.keys(cart).length){toast("Your bag is empty");return}const n=$("#tot").textContent;cart={};drawCart();openCart(false);toast(`Thank you. Your order of ${n} has been received (demo).`)};
+addEventListener("keydown",e=>{if(e.key==="Escape"){openCart(false);closeNav()}});
+
+/* Nav */
+$("#bg").onclick=()=>{const o=$("#nav").classList.toggle("on");$("#bg").setAttribute("aria-expanded",o);$("#bgs").innerHTML=o?"<path d='M6 6l12 12M18 6 6 18'/>":"<path d='M4 8h16M4 16h16'/>";document.body.classList.toggle("lock",o)};
+$$("nav a:not([data-cat])").forEach(a=>a.addEventListener("click",closeNav));
+const hd=$("#hd"),sc=()=>hd.classList.toggle("solid",scrollY>50);addEventListener("scroll",sc,{passive:true});sc();
+
+/* Reveal, newsletter, misc */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+$$(".rv").forEach(el=>io.observe(el));
+$("#nf").addEventListener("submit",e=>{e.preventDefault();const v=$("#ne").value.trim(),m=$("#nm");if(!/^\S+@\S+\.\S+$/.test(v)){m.textContent="Please enter a valid email address.";return}m.textContent="Welcome to the Sahar letter. Your first note is on its way.";$("#ne").value=""});
+$("#yr").textContent=new Date().getFullYear();
+badge($("#wc"),Object.keys(wish).length);drawCart();
+document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);
+const go=()=>setTimeout(()=>document.documentElement.classList.add("ready"),800);
+document.readyState==="complete"?go():addEventListener("load",go);
+setTimeout(()=>document.documentElement.classList.add("ready"),4000);
+})();
+</script>
+</body>
+</html>
